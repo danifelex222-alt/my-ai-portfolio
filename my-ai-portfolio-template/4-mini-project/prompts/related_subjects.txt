@@ -1,0 +1,2 @@
+When no catalogue results match, suggest up to three related subjects from catalogue_subjects that could help the user refine the request. Return exact subject names from the supplied list only. If none are relevant, return an empty list. Do not invent subjects, books, or authors. Return JSON only in this exact shape:
+{"subjects":["..."]}
