@@ -1,0 +1,121 @@
+book_id,title,author,subject,level,copies_available,shelf
+BK001,The Python Handbook,Mark Lutz,Programming,Beginner,10,B-01
+BK002,Learning Python,David Ascher,Programming,Intermediate,11,E-08
+BK003,Clean Code,Robert C. Martin,Software Engineering,Advanced,3,C-24
+BK004,The Pragmatic Programmer,Andrew Hunt,Software Engineering,Beginner,1,B-19
+BK005,Introduction to Algorithms,Thomas H. Cormen,Computer Science,Intermediate,6,A-01
+BK006,Artificial Intelligence: A Modern Approach,Stuart Russell,Artificial Intelligence,Beginner,1,D-08
+BK007,Deep Learning,Ian Goodfellow,Artificial Intelligence,Intermediate,8,A-18
+BK008,Hands-On Machine Learning,Aurélien Géron,Machine Learning,Advanced,3,G-08
+BK009,Database System Concepts,Abraham Silberschatz,Database,Beginner,7,E-01
+BK010,Designing Data-Intensive Applications,Martin Kleppmann,Database,Intermediate,12,C-23
+BK011,Computer Networking,Andrew S. Tanenbaum,Networking,Beginner,6,F-09
+BK012,Operating System Concepts,Abraham Silberschatz,Operating Systems,Intermediate,2,D-11
+BK013,The C Programming Language,Brian W. Kernighan,Programming,Advanced,1,B-13
+BK014,Eloquent JavaScript,Marijn Haverbeke,Programming,Beginner,1,F-12
+BK015,Java: The Complete Reference,Herbert Schildt,Programming,Intermediate,9,E-02
+BK016,HTML and CSS,Jon Duckett,Web Development,Beginner,11,H-18
+BK017,JavaScript: The Good Parts,Douglas Crockford,Web Development,Intermediate,1,G-03
+BK018,Learning SQL,Alan Beaulieu,Database,Advanced,8,E-21
+BK019,Data Science from Scratch,Joel Grus,Data Science,Beginner,9,F-19
+BK020,Practical Statistics for Data Scientists,Peter Bruce,Data Science,Intermediate,3,B-02
+BK021,The Elements of Statistical Learning,Trevor Hastie,Statistics,Beginner,10,D-10
+BK022,Think Python,Allen B. Downey,Programming,Intermediate,1,D-04
+BK023,Automate the Boring Stuff with Python,Al Sweigart,Programming,Advanced,6,E-15
+BK024,Computer Organization and Design,David A. Patterson,Computer Science,Beginner,10,F-06
+BK025,The Linux Command Line,William Shotts,Operating Systems,Intermediate,5,F-07
+BK026,Cybersecurity Essentials,Charles J. Brooks,Cybersecurity,Beginner,10,E-23
+BK027,The Web Application Hacker's Handbook,Dafydd Stuttard,Cybersecurity,Intermediate,10,B-20
+BK028,Cloud Computing,Rajkumar Buyya,Cloud Computing,Advanced,10,C-18
+BK029,Introduction to Robotics,John J. Craig,Robotics,Beginner,11,D-06
+BK030,Pattern Recognition and Machine Learning,Christopher Bishop,Machine Learning,Intermediate,7,G-09
+BK031,The Python Handbook (Catalogue Copy 2),Mark Lutz,Programming,Beginner,10,D-22
+BK032,Learning Python (Catalogue Copy 2),David Ascher,Programming,Intermediate,5,A-08
+BK033,Clean Code (Catalogue Copy 2),Robert C. Martin,Software Engineering,Advanced,0,F-13
+BK034,The Pragmatic Programmer (Catalogue Copy 2),Andrew Hunt,Software Engineering,Beginner,4,B-07
+BK035,Introduction to Algorithms (Catalogue Copy 2),Thomas H. Cormen,Computer Science,Intermediate,9,F-07
+BK036,Artificial Intelligence: A Modern Approach (Catalogue Copy 2),Stuart Russell,Artificial Intelligence,Beginner,10,H-13
+BK037,Deep Learning (Catalogue Copy 2),Ian Goodfellow,Artificial Intelligence,Intermediate,10,H-05
+BK038,Hands-On Machine Learning (Catalogue Copy 2),Aurélien Géron,Machine Learning,Advanced,4,C-08
+BK039,Database System Concepts (Catalogue Copy 2),Abraham Silberschatz,Database,Beginner,11,E-24
+BK040,Designing Data-Intensive Applications (Catalogue Copy 2),Martin Kleppmann,Database,Intermediate,9,G-19
+BK041,Computer Networking (Catalogue Copy 2),Andrew S. Tanenbaum,Networking,Beginner,6,F-08
+BK042,Operating System Concepts (Catalogue Copy 2),Abraham Silberschatz,Operating Systems,Intermediate,2,H-03
+BK043,The C Programming Language (Catalogue Copy 2),Brian W. Kernighan,Programming,Advanced,12,A-04
+BK044,Eloquent JavaScript (Catalogue Copy 2),Marijn Haverbeke,Programming,Beginner,2,C-22
+BK045,Java: The Complete Reference (Catalogue Copy 2),Herbert Schildt,Programming,Intermediate,6,B-13
+BK046,HTML and CSS (Catalogue Copy 2),Jon Duckett,Web Development,Beginner,6,H-17
+BK047,JavaScript: The Good Parts (Catalogue Copy 2),Douglas Crockford,Web Development,Intermediate,4,A-22
+BK048,Learning SQL (Catalogue Copy 2),Alan Beaulieu,Database,Advanced,11,B-22
+BK049,Data Science from Scratch (Catalogue Copy 2),Joel Grus,Data Science,Beginner,8,E-21
+BK050,Practical Statistics for Data Scientists (Catalogue Copy 2),Peter Bruce,Data Science,Intermediate,5,B-10
+BK051,The Elements of Statistical Learning (Catalogue Copy 2),Trevor Hastie,Statistics,Beginner,6,C-15
+BK052,Think Python (Catalogue Copy 2),Allen B. Downey,Programming,Intermediate,0,E-17
+BK053,Automate the Boring Stuff with Python (Catalogue Copy 2),Al Sweigart,Programming,Advanced,12,C-17
+BK054,Computer Organization and Design (Catalogue Copy 2),David A. Patterson,Computer Science,Beginner,1,E-21
+BK055,The Linux Command Line (Catalogue Copy 2),William Shotts,Operating Systems,Intermediate,8,D-05
+BK056,Cybersecurity Essentials (Catalogue Copy 2),Charles J. Brooks,Cybersecurity,Beginner,5,C-18
+BK057,The Web Application Hacker's Handbook (Catalogue Copy 2),Dafydd Stuttard,Cybersecurity,Intermediate,12,A-20
+BK058,Cloud Computing (Catalogue Copy 2),Rajkumar Buyya,Cloud Computing,Advanced,5,H-01
+BK059,Introduction to Robotics (Catalogue Copy 2),John J. Craig,Robotics,Beginner,1,F-10
+BK060,Pattern Recognition and Machine Learning (Catalogue Copy 2),Christopher Bishop,Machine Learning,Intermediate,3,A-08
+BK061,The Python Handbook (Catalogue Copy 3),Mark Lutz,Programming,Beginner,9,B-03
+BK062,Learning Python (Catalogue Copy 3),David Ascher,Programming,Intermediate,11,H-03
+BK063,Clean Code (Catalogue Copy 3),Robert C. Martin,Software Engineering,Advanced,12,C-05
+BK064,The Pragmatic Programmer (Catalogue Copy 3),Andrew Hunt,Software Engineering,Beginner,10,H-18
+BK065,Introduction to Algorithms (Catalogue Copy 3),Thomas H. Cormen,Computer Science,Intermediate,2,E-17
+BK066,Artificial Intelligence: A Modern Approach (Catalogue Copy 3),Stuart Russell,Artificial Intelligence,Beginner,9,G-07
+BK067,Deep Learning (Catalogue Copy 3),Ian Goodfellow,Artificial Intelligence,Intermediate,8,D-23
+BK068,Hands-On Machine Learning (Catalogue Copy 3),Aurélien Géron,Machine Learning,Advanced,4,G-22
+BK069,Database System Concepts (Catalogue Copy 3),Abraham Silberschatz,Database,Beginner,10,F-15
+BK070,Designing Data-Intensive Applications (Catalogue Copy 3),Martin Kleppmann,Database,Intermediate,8,H-04
+BK071,Computer Networking (Catalogue Copy 3),Andrew S. Tanenbaum,Networking,Beginner,3,D-03
+BK072,Operating System Concepts (Catalogue Copy 3),Abraham Silberschatz,Operating Systems,Intermediate,5,A-19
+BK073,The C Programming Language (Catalogue Copy 3),Brian W. Kernighan,Programming,Advanced,8,D-19
+BK074,Eloquent JavaScript (Catalogue Copy 3),Marijn Haverbeke,Programming,Beginner,3,A-03
+BK075,Java: The Complete Reference (Catalogue Copy 3),Herbert Schildt,Programming,Intermediate,11,A-08
+BK076,HTML and CSS (Catalogue Copy 3),Jon Duckett,Web Development,Beginner,1,A-11
+BK077,JavaScript: The Good Parts (Catalogue Copy 3),Douglas Crockford,Web Development,Intermediate,1,D-09
+BK078,Learning SQL (Catalogue Copy 3),Alan Beaulieu,Database,Advanced,10,H-07
+BK079,Data Science from Scratch (Catalogue Copy 3),Joel Grus,Data Science,Beginner,8,C-24
+BK080,Practical Statistics for Data Scientists (Catalogue Copy 3),Peter Bruce,Data Science,Intermediate,9,H-08
+BK081,The Elements of Statistical Learning (Catalogue Copy 3),Trevor Hastie,Statistics,Beginner,12,H-14
+BK082,Think Python (Catalogue Copy 3),Allen B. Downey,Programming,Intermediate,3,B-04
+BK083,Automate the Boring Stuff with Python (Catalogue Copy 3),Al Sweigart,Programming,Advanced,10,G-12
+BK084,Computer Organization and Design (Catalogue Copy 3),David A. Patterson,Computer Science,Beginner,6,G-15
+BK085,The Linux Command Line (Catalogue Copy 3),William Shotts,Operating Systems,Intermediate,11,A-22
+BK086,Cybersecurity Essentials (Catalogue Copy 3),Charles J. Brooks,Cybersecurity,Beginner,10,B-02
+BK087,The Web Application Hacker's Handbook (Catalogue Copy 3),Dafydd Stuttard,Cybersecurity,Intermediate,6,F-04
+BK088,Cloud Computing (Catalogue Copy 3),Rajkumar Buyya,Cloud Computing,Advanced,3,D-07
+BK089,Introduction to Robotics (Catalogue Copy 3),John J. Craig,Robotics,Beginner,8,H-05
+BK090,Pattern Recognition and Machine Learning (Catalogue Copy 3),Christopher Bishop,Machine Learning,Intermediate,6,C-09
+BK091,The Python Handbook (Catalogue Copy 4),Mark Lutz,Programming,Beginner,7,D-03
+BK092,Learning Python (Catalogue Copy 4),David Ascher,Programming,Intermediate,7,B-02
+BK093,Clean Code (Catalogue Copy 4),Robert C. Martin,Software Engineering,Advanced,10,A-03
+BK094,The Pragmatic Programmer (Catalogue Copy 4),Andrew Hunt,Software Engineering,Beginner,12,D-06
+BK095,Introduction to Algorithms (Catalogue Copy 4),Thomas H. Cormen,Computer Science,Intermediate,6,H-16
+BK096,Artificial Intelligence: A Modern Approach (Catalogue Copy 4),Stuart Russell,Artificial Intelligence,Beginner,3,G-02
+BK097,Deep Learning (Catalogue Copy 4),Ian Goodfellow,Artificial Intelligence,Intermediate,2,G-01
+BK098,Hands-On Machine Learning (Catalogue Copy 4),Aurélien Géron,Machine Learning,Advanced,6,E-15
+BK099,Database System Concepts (Catalogue Copy 4),Abraham Silberschatz,Database,Beginner,4,G-23
+BK100,Designing Data-Intensive Applications (Catalogue Copy 4),Martin Kleppmann,Database,Intermediate,11,H-05
+BK101,Computer Networking (Catalogue Copy 4),Andrew S. Tanenbaum,Networking,Beginner,3,E-07
+BK102,Operating System Concepts (Catalogue Copy 4),Abraham Silberschatz,Operating Systems,Intermediate,0,A-24
+BK103,The C Programming Language (Catalogue Copy 4),Brian W. Kernighan,Programming,Advanced,5,A-02
+BK104,Eloquent JavaScript (Catalogue Copy 4),Marijn Haverbeke,Programming,Beginner,9,H-17
+BK105,Java: The Complete Reference (Catalogue Copy 4),Herbert Schildt,Programming,Intermediate,8,C-02
+BK106,HTML and CSS (Catalogue Copy 4),Jon Duckett,Web Development,Beginner,8,B-06
+BK107,JavaScript: The Good Parts (Catalogue Copy 4),Douglas Crockford,Web Development,Intermediate,1,B-22
+BK108,Learning SQL (Catalogue Copy 4),Alan Beaulieu,Database,Advanced,3,G-04
+BK109,Data Science from Scratch (Catalogue Copy 4),Joel Grus,Data Science,Beginner,9,D-19
+BK110,Practical Statistics for Data Scientists (Catalogue Copy 4),Peter Bruce,Data Science,Intermediate,9,A-20
+BK111,The Elements of Statistical Learning (Catalogue Copy 4),Trevor Hastie,Statistics,Beginner,1,G-22
+BK112,Think Python (Catalogue Copy 4),Allen B. Downey,Programming,Intermediate,9,F-09
+BK113,Automate the Boring Stuff with Python (Catalogue Copy 4),Al Sweigart,Programming,Advanced,3,F-08
+BK114,Computer Organization and Design (Catalogue Copy 4),David A. Patterson,Computer Science,Beginner,4,G-05
+BK115,The Linux Command Line (Catalogue Copy 4),William Shotts,Operating Systems,Intermediate,10,E-15
+BK116,Cybersecurity Essentials (Catalogue Copy 4),Charles J. Brooks,Cybersecurity,Beginner,5,B-01
+BK117,The Web Application Hacker's Handbook (Catalogue Copy 4),Dafydd Stuttard,Cybersecurity,Intermediate,7,B-03
+BK118,Cloud Computing (Catalogue Copy 4),Rajkumar Buyya,Cloud Computing,Advanced,8,D-17
+BK119,Introduction to Robotics (Catalogue Copy 4),John J. Craig,Robotics,Beginner,4,C-12
+BK120,Pattern Recognition and Machine Learning (Catalogue Copy 4),Christopher Bishop,Machine Learning,Intermediate,1,D-12
