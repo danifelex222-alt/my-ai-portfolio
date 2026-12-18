@@ -1,15 +1,15 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Dani Felex
 **Course:** Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+Good in problem solving and data analysis also app development
 
 ## Skills I learned
-- 
-- 
+- problem solving
+- app development
 
 ## My work
 | Day | Folder | What is inside |
